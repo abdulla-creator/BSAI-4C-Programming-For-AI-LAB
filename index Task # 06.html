@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Profiling System</title>
+</head>
+<body>
+
+<h2>Upload Image for Face Detection</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="image" required>
+    <button type="submit">Upload</button>
+</form>
+
+{% if result %}
+<h3>Detected Result:</h3>
+<img src="{{ result }}" width="400">
+{% endif %}
+
+</body>
+</html>
